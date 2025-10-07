@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Version Control System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Version Control System</h1>
+        <p>Dasar Teori Version Control, Git, dan GitHub</p>
+    </header>
+
+    <nav>
+    <a href="#pengertian">Pengertian</a>
+    <a href="#jenis-vcs">Jenis VCS</a>
+    <a href="#git">Git</a>
+    <a href="#github">GitHub</a>
+    </nav>
+
+    <main> 
+        <section id="pengertian" class="kartu">
+            <h2>1. Pengertian Version Control System</h2>
+            <p><strong>Version Control System</strong> Version Control System, disebut juga revision control system atau source code 
+                management adalah sistem yang mengelola perubahan dari sebuah dokumen 
+                program computer, website dan kumpulan informasi lain. Karena sistem ini 
+                merekam perubahan yang terjadi pada sebuah dokumen atau sekumpulan 
+                dokumen dari waktu ke waktu maka dimungkinkan untuk kembali ke versi tertentu 
+                di kemudian hari.</p>
+        </section>
+        
+        <section id="jenis-vcs" class="kartu">
+            <h2>2. Jenis-Jenis Version Control System</h2>
+            <h3>a. Local Version Control System</h3>
+            <p>Metode version-control yang digunakan oleh banyak orang adalah menyalin dokumen ke folder lain. Pendekatan ini sangat umum karena sangat 
+                sederhana, tetapi juga sangat rentan terjadi kesalahan. Sangatlah mudah 
+                untuk lupa folder mana yang sedang digunakan dan secara tidak sengaja 
+                menulis ke dokumen yang salah atau menyalin dokumen yang tidak dimaksudkan. Untuk menyelesaikan masalah ini, programmer zaman dulu 
+                mengembangkan local VCSs yang memiliki sebuah database sederhana yang 
+                menyimpan seluruh perubahan terhadap dokumen dalam revision control.</p>
+            <h3>b. Centralized Version Control System</h3>
+            <p>Sistem ini menawarkan berbagai kelebihan, khususnya jika dibandingkan lokal Version Control System. Misalnya, semua orang tahu hingga batas 
+                tertentu apa yang orang lain lakukan dalam proyek. Akan tetapi, sistem ini juga memiliki kekurangan yang besar. Jika server mati dalam beberapa jam, maka 
+                pada jam-jam tersebut orang-orang tidak bisa berkolaborasi ataupun menyimpan perubahan yang telah dikerjakan. Jika hard disk dari database 
+                sentral corrupt dan tidak ada cadangan yang disimpan, maka seluruh hal yang dikerjakan akan hilang, kecuali rekaman Tunggal yang dimiliki secara lokal.</p>
+            <h3>c. Distributed Version Control System</h3>
+            <p>Dalam DVCS (seperti Git, Mercurial, atau Darcs), klien tidak hanya mengunduh salinan terbaru dari dokumen; melainkan, menyalin seluruh 
+                repositori, termasuk riwayat lengkapnya. Oleh karena itu, jika server mati dan sistem-sistem ini berkolaborasi melalui server tersebut, repositori klien mana 
+                pun dapat disalin kembali ke server untuk memulihkannya.</p>
+        </section>
+
+        <section id="git" class="kartu">
+            <h2>3. Git</h2>
+            <p><strong>Git</strong> adalah distributed version control software system yang mampu menangani 
+                perubahan dari source code atau data. Git sering digunakan untuk mengontrol source code oleh programmers yang secara berkolaborasi mengembangkan sistem.</p>
+            <ul>
+                <li><strong>modified</strong> artinya berkas telah diubah namun belum men-commit-nya ke database</li>
+                <li><strong>staging</strong> artinya file yang diubah pada versi saat ini telah ditandai untuk direkam pada commit selanjutnya</li>
+                <li><strong>committed</strong> artinya data telah secara aman disimpan di lokal database</li>
+            </ul>
+        </section>
+        
+        <section id="github" class="kartu">
+            <h2>4. GitHub</h2>
+            <p><strong>GitHub</strong> adalah sebuah platform yang memungkinkan developer untuk membuat, menyimpan, mengatur serta membagikan kode yang dibuat. Github 
+                menggunakan git untuk menyediakan distributed version control dan github sendiri menyediakan kontrol akses, tracking bug, software feature request, task 
+                management, continues integration serta wikis untuk setiap proyeknya.</p>
+    </main>
+</body>
+</html>

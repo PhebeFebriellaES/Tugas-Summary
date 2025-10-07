@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #b1dbd8;
+  color: #333;
+  line-height: 2,0;
+}
+
+/* Header */
+header {
+  background: rgb(5, 113, 118);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 25px;
+}
+
+/* Navbar */
+nav {
+  background: rgb(253, 236, 215);
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #034736;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #1b4b49;
+  text-decoration: underline;
+}
+
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+}
+
+.kartu {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.kartu h2 {
+  color: #1a1b1b;
+  margin-bottom: 20px;
+}
+
+.kartu h3 {
+  margin-top: 20px;
+  color: #54bac3;
+}
+
+.kartu p {
+  margin: 0.10px 0;
+}
+
+ul {
+  list-style: disc;
+  margin: 5px 0 5px 8px;
+}
